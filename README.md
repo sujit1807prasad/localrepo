@@ -14,3 +14,4 @@ hiiiiii
 Hiii
 hi
 hi
+This program demonstrates how functions make a large program easier to organize and maintain.
