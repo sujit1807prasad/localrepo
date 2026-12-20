@@ -16,3 +16,11 @@ hi
 hi
 This program demonstrates how functions make a large program easier to organize and maintain.
 Java Certificate Complete ✅ 
+Quick Answers:
+- Dictionary is a key-value data structure.
+- Dictionaries are mutable.
+- Duplicate keys are not allowed.
+- Duplicate values are allowed.
+- get() avoids a KeyError for missing keys by default.
+- Dictionary lookup is O(1) on average.
+- Lists cannot be dictionary keys because they are unhashable.
