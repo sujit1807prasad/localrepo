@@ -29,3 +29,4 @@ Quick Answers:
   python programming
   pppppppprogramming
   python programming 
+Today we are going to learn JavaScript 
